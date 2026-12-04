@@ -1,0 +1,235 @@
+/* General Styling */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: #080D1A;
+    color: white;
+    min-height: 100vh;
+    text-align: center;
+}
+
+/* Header */
+
+header {
+    padding: 35px 15px;
+}
+
+header h1 {
+    font-size: 32px;
+    letter-spacing: 3px;
+}
+
+header h1 span {
+    color: #00D9FF;
+}
+
+header p {
+    color: #9AAAC5;
+    margin-top: 8px;
+}
+
+/* Main Container */
+
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    flex-wrap: wrap;
+    gap: 30px;
+    padding: 30px 20px;
+}
+
+/* Cards */
+
+.card {
+    background: #111C30;
+    border: 1px solid #263B5A;
+    border-radius: 18px;
+    padding: 35px 25px;
+    width: 420px;
+    max-width: 100%;
+    box-shadow: 0 10px 30px rgba(0, 217, 255, 0.08);
+}
+
+.card h2 {
+    color: #00D9FF;
+    margin-bottom: 30px;
+    font-size: 24px;
+}
+
+/* Digital Clock */
+
+#clock {
+    font-size: clamp(36px, 8vw, 55px);
+    font-weight: bold;
+    color: #00E5FF;
+    text-shadow: 0 0 15px rgba(0, 229, 255, 0.5);
+    letter-spacing: 2px;
+}
+
+#ampm {
+    color: #9AAAC5;
+    margin-top: 5px;
+    font-size: 18px;
+}
+
+#date {
+    color: #B8C7DC;
+    margin-top: 25px;
+    font-size: 17px;
+}
+
+/* Stopwatch */
+
+#stopwatch {
+    font-size: clamp(30px, 7vw, 44px);
+    color: #00E5FF;
+    font-weight: bold;
+    margin: 25px 0;
+    letter-spacing: 1px;
+}
+
+/* Buttons */
+
+.buttons {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+}
+
+button {
+    border: none;
+    padding: 12px 20px;
+    border-radius: 8px;
+    background: #0879D9;
+    color: white;
+    font-size: 15px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover:not(:disabled) {
+    background: #00BFEA;
+    transform: translateY(-3px);
+}
+
+button:disabled {
+    opacity: 0.45;
+    cursor: not-allowed;
+}
+
+#pauseBtn {
+    background: #D99016;
+}
+
+#pauseBtn:hover:not(:disabled) {
+    background: #F0A524;
+}
+
+#pauseBtn.resume-mode {
+    background: #16A34A;
+}
+
+#pauseBtn.resume-mode:hover:not(:disabled) {
+    background: #22C55E;
+}
+
+#stopBtn {
+    background: #D94150;
+}
+
+#stopBtn:hover:not(:disabled) {
+    background: #EB5261;
+}
+
+#lapBtn {
+    background: #167C75;
+}
+
+#lapBtn:hover:not(:disabled) {
+    background: #1E9E95;
+}
+
+/* Lap Times */
+
+.lap-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 30px;
+    margin-bottom: 15px;
+}
+
+.card h3 {
+    margin: 0;
+    color: #00D9FF;
+}
+
+#clearLapsBtn {
+    padding: 6px 12px;
+    font-size: 12px;
+    background: transparent;
+    border: 1px solid #263B5A;
+    color: #9AAAC5;
+}
+
+#clearLapsBtn:hover:not(:disabled) {
+    background: #1B2B43;
+    color: #FFFFFF;
+    transform: none;
+}
+
+#laps {
+    list-style: none;
+    max-height: 160px;
+    overflow-y: auto;
+}
+
+#laps li {
+    background: #1B2B43;
+    padding: 12px;
+    margin: 8px 0;
+    border-radius: 8px;
+    color: #DCE8F8;
+    display: flex;
+    justify-content: space-between;
+}
+
+/* Footer */
+
+footer {
+    padding: 30px 15px;
+    color: #8292AC;
+    font-size: 14px;
+    line-height: 2;
+}
+
+/* Responsive Design */
+
+@media (max-width: 600px) {
+
+    header h1 {
+        font-size: 26px;
+    }
+
+    .container {
+        padding: 15px;
+        gap: 20px;
+    }
+
+    .card {
+        width: 100%;
+        padding: 30px 15px;
+    }
+
+    button {
+        padding: 11px 15px;
+    }
+}

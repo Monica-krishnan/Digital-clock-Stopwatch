@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Digital Clock & Stopwatch</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>TIME<span>ZONE</span></h1>
+        <p>Your Time, Your Control</p>
+    </header>
+
+    <main class="container">
+
+        <!-- Digital Clock -->
+        <section class="card clock-card">
+
+            <h2>Digital Clock</h2>
+
+            <div id="clock">00:00:00</div>
+
+            <div id="ampm">AM</div>
+
+            <div id="date">Loading date...</div>
+
+        </section>
+
+
+        <!-- Stopwatch -->
+        <section class="card stopwatch-card">
+
+            <h2>Stopwatch</h2>
+
+            <div id="stopwatch">00:00:00.00</div>
+
+            <div class="buttons">
+
+                <button id="startBtn">Start</button>
+
+                <button id="stopBtn" disabled>Stop</button>
+
+                <button id="pauseBtn" disabled>Pause</button>
+
+                <button id="lapBtn" disabled>Lap</button>
+
+            </div>
+
+            <div class="lap-header">
+                <h3>Lap Times</h3>
+                <button id="clearLapsBtn" type="button" disabled>Clear History</button>
+            </div>
+
+            <ul id="laps">
+                <li>No laps recorded yet</li>
+            </ul>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Designed with HTML, CSS & JavaScript</p>
+        <p>© 2026 TIMEZONE</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
