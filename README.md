@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # TIMEZONE — Digital Clock & Stopwatch
 
 A responsive web application featuring a live 12-hour **Digital Clock** and a centisecond-precision **Stopwatch** with persistent lap history, built with vanilla HTML, CSS, and JavaScript.
@@ -34,3 +35,6 @@ No installation, build tools, or external dependencies are required.
 
 1. Download or clone the repository.
 2. Open `indext.html` in any modern web browser.
+=======
+# CODETECH-INTERNSHIP-2
+>>>>>>> d3bb149eda4a769a48d3fab39a47861f5bf11aaf
