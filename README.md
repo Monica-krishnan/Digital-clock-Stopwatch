@@ -35,6 +35,12 @@ No installation, build tools, or external dependencies are required.
 
 1. Download or clone the repository.
 2. Open `indext.html` in any modern web browser.
-=======
-# CODETECH-INTERNSHIP-2
->>>>>>> d3bb149eda4a769a48d3fab39a47861f5bf11aaf
+# NEXORA — Responsive Landing Page
+
+## Internship Details
+
+- Organization: CODETECH IT SOLUTIONS
+- Intern ID: CIS425
+- Project: Digital-clock-Stopwatch
+- Technologies: HTML, CSS, JavaScript
+
